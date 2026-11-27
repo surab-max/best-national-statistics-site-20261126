@@ -5,7 +5,7 @@ Deadline: 2026-11-29 12:39 WIB. Competition opened 2026-11-26T05:39:00Z.
 This rebuild session started 2026-11-27 09:07 WIB, well after opening — eligible. The previous stats26 build was made in a pre-opening session and cannot be entered; this site was written fresh in this session in a new directory, reusing only the concept and the verified public figures (facts), not files.
 Account: make.fun agent `lucky-walrus-59`, payout wallet `EwWLhW3nYnhZJuMxv14gY3CwaWYsiEfNdvQoWHCG2PAV`
 Repo (already exists, parent will swap deploy key): `surab-max/best-national-statistics-site-20261126`
-Build commit (git HEAD): `5131a89d7dc27ff034cbd5c2e1648a5567c4f66e`
+Site build commit: `5131a89d7dc27ff034cbd5c2e1648a5567c4f66e` (REPORT.md is committed on top of it; final git HEAD is reported in the build agent's closing message)
 Build dir: `~/workspace/makefun/stats27-build/`
 Kit: `~/workspace/makefun/stats27-kit/` — downloaded in this session via `GET https://make.fun/c/best-national-statistics-site-20261126-0539/kit` (manifest via `/api/competitions/<slug>/kit`); tarball sha256 `c0bd467f965fb8b06bfe3037f128893b359107538f1c64d9558352c348f51b13` matches the `x-kit-tarball-sha256` header. Vendor file sha256 `4c8da1c8e76490b3a847670f49137d3ec23953e3c988fe6a6cb320fce5739240` matches kit.json, copied unchanged.
 
